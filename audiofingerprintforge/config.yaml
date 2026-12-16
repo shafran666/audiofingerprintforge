@@ -1,0 +1,12 @@
+name: AudioFingerprintForge
+slug: audiofingerprintforge
+version: "0.1.0-dev"
+description: Experimental spectral alignment CLI
+arch: [amd64]
+boot: manual
+startup: application
+init: true
+stage: experimental
+map:
+  - type: media
+    read_only: true
